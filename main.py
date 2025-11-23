@@ -48,7 +48,7 @@ def main():
         types.Content(role="user", parts=[types.Part(text=contents)]),
     ]
 
-    for _ in range(10):  # Limit to 4 iterations to avoid infinite loops
+    for _ in range(20):  # Limit to 20 iterations to avoid infinite loops
         try:
             response = client.models.generate_content(model="gemini-2.0-flash-001",
                                                     contents=messages,
